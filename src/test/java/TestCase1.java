@@ -1,4 +1,3 @@
-import Utilities.Utility;
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.android.AndroidDriver;
 import io.appium.java_client.android.options.UiAutomator2Options;
@@ -22,7 +21,6 @@ public class TestCase1 {
         options.setApp("C:\\Users\\mahmo\\Downloads\\mda-2.2.0-25.apk");
         options.setAutomationName("UiAutomator2");
         driver=new AndroidDriver(new URL("http://127.0.0.1:4723"),options);
-        Utility.implicitlyWait(driver,10);
     }
 
     @Test
